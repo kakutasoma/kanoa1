@@ -1,0 +1,22 @@
+.animate {
+    opacity: 0;
+    transition: opacity 3s, transform 3s;
+  }
+  .animate.sr {
+    transform:translateX(+200px);
+  }
+  
+  .animate.sl {
+    transform:translateX(-200px);
+  }
+  .animate.delay {
+    transition-delay: 0.5s;
+  }
+  
+  .animate.delay-more {
+    transition-delay: 1s;
+  }
+  .animate.appear {
+    opacity: 1;
+    transform:none;
+  }
